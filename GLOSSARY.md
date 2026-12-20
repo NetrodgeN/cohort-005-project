@@ -93,6 +93,20 @@ A Refund where the money couldn't be sent. The Refund Request stays approved, be
 The amount of Watched time on a course past which a Student can no longer get a Refund, because they've had the course.
 _Avoid_: Watch cap, Viewing threshold
 
+### Discussion
+
+**Comment**:
+Something a person posts under a lesson. Every Comment is either top-level or a Discussion Reply.
+_Avoid_: Post, Message
+
+**Discussion Question**:
+A top-level Comment on a lesson by anyone other than the course's Instructor. It's waiting for the Instructor or a Platform Admin to answer it. Not a question in a lesson's quiz.
+_Avoid_: Question (on its own), Thread, Ticket
+
+**Discussion Reply**:
+A Comment that answers a top-level Comment. Discussion Replies go one level deep only.
+_Avoid_: Reply (on its own), Answer, Response
+
 ### Notifications
 
 **Notification**:
